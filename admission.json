@@ -1,0 +1,65 @@
+{
+  "main": {
+    "message": "👋 Welcome to ABC College Admission Assistant.\n\nPlease choose an option.",
+    "options": [
+      "Admission Process",
+      "Courses",
+      "Fee Structure",
+      "Eligibility",
+      "Documents Required",
+      "Contact Office"
+    ]
+  },
+
+  "Admission Process": {
+    "message": "Select your course.",
+    "options": [
+      "BCA",
+      "BBA",
+      "B.Com",
+      "Main Menu"
+    ]
+  },
+
+  "Courses": {
+    "message": "Select a course.",
+    "options": [
+      "BCA",
+      "BBA",
+      "B.Com",
+      "Main Menu"
+    ]
+  },
+
+  "Eligibility": {
+    "message": "General Eligibility\n\n✔ 10+2 Passed\n✔ Minimum 45-50% marks.",
+    "options": [
+      "Admission Process",
+      "Main Menu"
+    ]
+  },
+
+  "Fee Structure": {
+    "message": "Select a course.",
+    "options": [
+      "BCA",
+      "BBA",
+      "B.Com",
+      "Main Menu"
+    ]
+  },
+
+  "Documents Required": {
+    "message": "Required Documents\n\n• 10th Marksheet\n• 12th Marksheet\n• Aadhaar Card\n• Transfer Certificate\n• Passport Photo",
+    "options": [
+      "Main Menu"
+    ]
+  },
+
+  "Contact Office": {
+    "message": "Admission Office\n\n📞 +91-9876543210\n📧 admission@abccollege.edu",
+    "options": [
+      "Main Menu"
+    ]
+  }
+}
